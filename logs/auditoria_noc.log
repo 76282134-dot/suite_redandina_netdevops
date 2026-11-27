@@ -1,0 +1,4 @@
+﻿[2026-11-27 16:45:10] ALERTA INTERFAZ: Loopback20 caida en RTR-SUC-CARAZ. Ejecutando autoreparacion...
+[2026-11-27 16:45:12] REPARACION EXITOSA: Loopback20 levantada en RTR-SUC-CARAZ.
+[2026-11-27 16:45:18] ALERTA CRITICA OSPF en RTR-CORE-HUARAZ: Se detectaron 3/4 vecinos activos.
+[2026-11-27 16:45:23] FALLA DE CONEXION: Router RTR-SUC-CHIMBOTE (192.168.1.5) inalcanzable.
